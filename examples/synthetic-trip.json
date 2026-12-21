@@ -1,0 +1,34 @@
+{
+  "synthetic": true,
+  "notice": "Invented example data. Not a real trip, booking, account, or traveler.",
+  "trip_id": "example-trip-001",
+  "traveler_ref": "traveler-a",
+  "origin": "Example City",
+  "destination": "Sample Town",
+  "depart_date": "2026-03-10",
+  "return_date": "2026-03-14",
+  "legs": [
+    {
+      "mode": "train",
+      "from": "Example City Central",
+      "to": "Sample Town Station",
+      "depart_time": "2026-03-10T09:00:00Z",
+      "arrive_time": "2026-03-10T12:30:00Z",
+      "confirmation_ref": "EXAMPLE-0001"
+    },
+    {
+      "mode": "train",
+      "from": "Sample Town Station",
+      "to": "Example City Central",
+      "depart_time": "2026-03-14T15:00:00Z",
+      "arrive_time": "2026-03-14T18:30:00Z",
+      "confirmation_ref": "EXAMPLE-0002"
+    }
+  ],
+  "lodging": {
+    "name": "Example Guesthouse",
+    "check_in": "2026-03-10",
+    "check_out": "2026-03-14",
+    "confirmation_ref": "EXAMPLE-0003"
+  }
+}
